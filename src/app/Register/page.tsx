@@ -15,7 +15,6 @@ function Register() {
                     <h2 className="text-2xl font-bold text-gray-800">Create Account</h2>
                     <p className="text-gray-500">Join us today! It’s quick & easy</p>
                 </div>
-
                 <form className="space-y-4">
                     <div className="flex items-center border rounded-xl px-3 py-2 bg-gray-50 focus-within:ring-2 focus-within:ring-indigo-400">
                         <User className="text-gray-400 w-5 h-5 mr-2" />
